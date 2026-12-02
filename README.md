@@ -7,8 +7,6 @@ Penelitian berfokus pada dua aspek:
 1. **Kelengkapan data:** apakah seluruh event berhasil masuk ke tabel target.
 2. **Ketahanan layanan kueri:** apakah DBMS tetap melayani kueri tanpa kegagalan ketika *replay* berlangsung.
 
-> **Catatan ruang lingkup:** eksperimen pendahuluan 100.000 event untuk kebutuhan ITERA tidak termasuk dalam hasil formal artikel ini.
-
 ## Ringkasan eksperimen
 
 ```text
@@ -276,4 +274,4 @@ Jika menggunakan kode atau hasil penelitian ini, cantumkan sitasi artikel ilmiah
 
 ## Status repositori
 
-Repositori ini disiapkan sebagai arsip kode dan hasil ringkas penelitian formal. Artefak yang tidak aman atau terlalu besar untuk GitHub disimpan terpisah sebagai backup penelitian dan tidak menjadi bagian dari distribusi publik.
+Repositori ini disiapkan sebagai arsip kode dan hasil ringkas penelitian formal.
