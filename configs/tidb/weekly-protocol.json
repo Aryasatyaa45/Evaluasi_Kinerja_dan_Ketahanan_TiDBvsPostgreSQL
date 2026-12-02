@@ -1,0 +1,17 @@
+{
+  "label": "weekly-tidb-20261113",
+  "scope": "FHVHV canonical event_datetime 2025-01-01 inclusive through 2025-01-08 exclusive",
+  "engine": "TiDB v8.5.2 with forced TiFlash analytical read",
+  "input_rows": 4235197,
+  "chunks": 424,
+  "chunk_size": 10000,
+  "compression": [650, 1300, 1950],
+  "concurrency": [1, 4, 8],
+  "query_window_seconds": 1200,
+  "query_interval_seconds": 1,
+  "query_timeout_seconds": 120,
+  "pilot": "c=650,k=1 must PASS before remaining eight cells",
+  "intercell": "sequential; no planned TiKV/TiFlash restart; retire finished TiFlash replica only; retain row-store, results, logs, and failed attempts",
+  "minimum_resource_gate": "disk >=40 GiB free and memory >=2 GiB available",
+  "validity_note": "planned replay time matches monthly tiers approximately, but c and input event count differ; cross-period latency is not a pure scale effect; no independent repeats or CPU-credit validation"
+}

@@ -1,0 +1,78 @@
+﻿services:
+  pd0:
+    image: pingcap/pd:v8.5.2
+    ports:
+      - "42379:2379"
+    volumes:
+      - /path/to/experiment-root/compose/tidb-htap-pinned/config/pd-reference.toml:/pd.toml:ro
+      - /path/to/experiment-root/compose/tidb-htap-pinned/data:/data
+      - /path/to/experiment-root/compose/tidb-htap-pinned/logs:/logs
+    command:
+      - --name=pd0
+      - --client-urls=http://0.0.0.0:2379
+      - --peer-urls=http://0.0.0.0:2380
+      - --advertise-client-urls=http://pd0:2379
+      - --advertise-peer-urls=http://pd0:2380
+      - --initial-cluster=pd0=http://pd0:2380
+      - --data-dir=/data/pd
+      - --config=/pd.toml
+      - --log-file=/logs/pd.log
+    mem_limit: 768m
+    cpus: 0.5
+    restart: on-failure
+
+  tikv:
+    image: pingcap/tikv:v8.5.2
+    volumes:
+      - /path/to/experiment-root/compose/tidb-htap-pinned/config/tikv-v8.5.2.toml:/tikv.toml:ro
+      - /path/to/experiment-root/compose/tidb-htap-pinned/data:/data
+      - /path/to/experiment-root/compose/tidb-htap-pinned/logs:/logs
+    command:
+      - --addr=0.0.0.0:20160
+      - --advertise-addr=tikv:20160
+      - --status-addr=0.0.0.0:20180
+      - --data-dir=/data/tikv
+      - --pd=pd0:2379
+      - --config=/tikv.toml
+      - --log-file=/logs/tikv.log
+    depends_on:
+      - pd0
+    mem_limit: 7g
+    cpus: 2.0
+    restart: on-failure
+
+  tidb:
+    image: pingcap/tidb:v8.5.2
+    ports:
+      - "4400:4000"
+      - "11080:10080"
+    volumes:
+      - /path/to/experiment-root/compose/tidb-htap-pinned/logs:/logs
+    command:
+      - --status=10080
+      - --advertise-address=tidb
+      - --store=tikv
+      - --path=pd0:2379
+      - --log-file=/logs/tidb.log
+    depends_on:
+      - tikv
+    mem_limit: 1g
+    cpus: 1.0
+    restart: on-failure
+
+  tiflash:
+    image: pingcap/tiflash:v8.5.2
+    volumes:
+      - /path/to/experiment-root/compose/tidb-htap-pinned/config/tiflash-v8.5.2.toml:/tiflash.toml:ro
+      - /path/to/experiment-root/compose/tidb-htap-pinned/config/tiflash-learner-v8.5.2.toml:/tiflash-learner.toml:ro
+      - /path/to/experiment-root/compose/tidb-htap-pinned/data:/data
+      - /path/to/experiment-root/compose/tidb-htap-pinned/logs:/logs
+    command:
+      - --config=/tiflash.toml
+    depends_on:
+      - tikv
+      - tidb
+    mem_limit: 4g
+    cpus: 1.0
+    restart: on-failure
+

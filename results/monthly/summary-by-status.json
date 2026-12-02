@@ -1,0 +1,5 @@
+{
+  "postgresql:PASS": 9,
+  "tidb:PASS": 2,
+  "tidb:VALID_DEGRADED": 7
+}

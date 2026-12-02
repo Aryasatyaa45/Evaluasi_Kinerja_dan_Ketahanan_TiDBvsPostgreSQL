@@ -1,0 +1,21 @@
+﻿services:
+  postgres:
+    image: postgres:16
+    container_name: skripsi-postgres
+    restart: "no"
+    environment:
+      POSTGRES_USER: skripsi
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?required_at_start}
+      POSTGRES_DB: fhvhv
+      TZ: UTC
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - /path/to/experiment-root/data/postgres:/var/lib/postgresql/data
+    shm_size: "1gb"
+    deploy:
+      resources:
+        limits:
+          cpus: "3.0"
+          memory: 6g
+

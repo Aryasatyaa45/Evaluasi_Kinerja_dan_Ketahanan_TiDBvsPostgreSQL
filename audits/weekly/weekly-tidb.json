@@ -1,0 +1,65 @@
+{
+  "1300:1": {
+    "engine_read": "tikv",
+    "rows": 42242,
+    "sha256": "ed285711c86ecc2d51ee7c24545d1a6654d5554d1f9712b245de39466f40b448",
+    "table": "formal_tidb_week_c1300_k1_20261113_143249",
+    "trip_count_sum": 4235197
+  },
+  "1300:4": {
+    "engine_read": "tikv",
+    "rows": 42242,
+    "sha256": "ed285711c86ecc2d51ee7c24545d1a6654d5554d1f9712b245de39466f40b448",
+    "table": "formal_tidb_week_c1300_k4_20261113_145304",
+    "trip_count_sum": 4235197
+  },
+  "1300:8": {
+    "engine_read": "tikv",
+    "rows": 42242,
+    "sha256": "ed285711c86ecc2d51ee7c24545d1a6654d5554d1f9712b245de39466f40b448",
+    "table": "formal_tidb_week_c1300_k8_20261113_151326",
+    "trip_count_sum": 4235197
+  },
+  "1950:1": {
+    "engine_read": "tikv",
+    "rows": 42242,
+    "sha256": "ed285711c86ecc2d51ee7c24545d1a6654d5554d1f9712b245de39466f40b448",
+    "table": "formal_tidb_week_c1950_k1_20261113_153354",
+    "trip_count_sum": 4235197
+  },
+  "1950:4": {
+    "engine_read": "tikv",
+    "rows": 42242,
+    "sha256": "ed285711c86ecc2d51ee7c24545d1a6654d5554d1f9712b245de39466f40b448",
+    "table": "formal_tidb_week_c1950_k4_20261113_155405",
+    "trip_count_sum": 4235197
+  },
+  "1950:8": {
+    "engine_read": "tikv",
+    "rows": 42242,
+    "sha256": "ed285711c86ecc2d51ee7c24545d1a6654d5554d1f9712b245de39466f40b448",
+    "table": "formal_tidb_week_c1950_k8_20261113_161421",
+    "trip_count_sum": 4235197
+  },
+  "650:1": {
+    "engine_read": "tikv",
+    "rows": 42242,
+    "sha256": "ed285711c86ecc2d51ee7c24545d1a6654d5554d1f9712b245de39466f40b448",
+    "table": "formal_tidb_week_c650_k1_20261113_133122",
+    "trip_count_sum": 4235197
+  },
+  "650:4": {
+    "engine_read": "tikv",
+    "rows": 42242,
+    "sha256": "ed285711c86ecc2d51ee7c24545d1a6654d5554d1f9712b245de39466f40b448",
+    "table": "formal_tidb_week_c650_k4_20261113_135208",
+    "trip_count_sum": 4235197
+  },
+  "650:8": {
+    "engine_read": "tikv",
+    "rows": 42242,
+    "sha256": "ed285711c86ecc2d51ee7c24545d1a6654d5554d1f9712b245de39466f40b448",
+    "table": "formal_tidb_week_c650_k8_20261113_141229",
+    "trip_count_sum": 4235197
+  }
+}

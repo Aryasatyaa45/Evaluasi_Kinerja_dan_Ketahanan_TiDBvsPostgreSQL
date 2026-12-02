@@ -1,0 +1,17 @@
+{
+  "label": "weekly-postgres-20261114",
+  "scope": "FHVHV canonical event_datetime 2025-01-01 inclusive through 2025-01-08 exclusive",
+  "engine": "PostgreSQL 16.15 single instance, matching weekly TiDB input and analytical aggregation",
+  "input_rows": 4235197,
+  "chunks": 424,
+  "chunk_size": 10000,
+  "compression": [650, 1300, 1950],
+  "concurrency": [1, 4, 8],
+  "query_window_seconds": 1200,
+  "query_interval_seconds": 1,
+  "query_timeout_seconds": 120,
+  "pilot": "c=650,k=1 must PASS before remaining eight cells",
+  "intercell": "sequential; no planned PostgreSQL restart; retain row-store, results, logs, and failed attempts",
+  "minimum_resource_gate": "disk >=40 GiB free and memory >=2 GiB available",
+  "validity_note": "matched input, c/k, window, timeout and query semantics; databases have different component limits; CPU credit and simultaneous result equivalence not established"
+}

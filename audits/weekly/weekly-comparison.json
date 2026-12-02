@@ -1,0 +1,159 @@
+{
+  "matches": 9,
+  "pairs": {
+    "1300:1": {
+      "equal": true,
+      "postgres": {
+        "engine_read": "postgres",
+        "rows": 42242,
+        "sha256": "ed285711c86ecc2d51ee7c24545d1a6654d5554d1f9712b245de39466f40b448",
+        "table": "formal_pg_week_c1300_k1_20261113_193523",
+        "trip_count_sum": 4235197
+      },
+      "tidb": {
+        "engine_read": "tikv",
+        "rows": 42242,
+        "sha256": "ed285711c86ecc2d51ee7c24545d1a6654d5554d1f9712b245de39466f40b448",
+        "table": "formal_tidb_week_c1300_k1_20261113_143249",
+        "trip_count_sum": 4235197
+      }
+    },
+    "1300:4": {
+      "equal": true,
+      "postgres": {
+        "engine_read": "postgres",
+        "rows": 42242,
+        "sha256": "ed285711c86ecc2d51ee7c24545d1a6654d5554d1f9712b245de39466f40b448",
+        "table": "formal_pg_week_c1300_k4_20261113_195528",
+        "trip_count_sum": 4235197
+      },
+      "tidb": {
+        "engine_read": "tikv",
+        "rows": 42242,
+        "sha256": "ed285711c86ecc2d51ee7c24545d1a6654d5554d1f9712b245de39466f40b448",
+        "table": "formal_tidb_week_c1300_k4_20261113_145304",
+        "trip_count_sum": 4235197
+      }
+    },
+    "1300:8": {
+      "equal": true,
+      "postgres": {
+        "engine_read": "postgres",
+        "rows": 42242,
+        "sha256": "ed285711c86ecc2d51ee7c24545d1a6654d5554d1f9712b245de39466f40b448",
+        "table": "formal_pg_week_c1300_k8_20261113_201536",
+        "trip_count_sum": 4235197
+      },
+      "tidb": {
+        "engine_read": "tikv",
+        "rows": 42242,
+        "sha256": "ed285711c86ecc2d51ee7c24545d1a6654d5554d1f9712b245de39466f40b448",
+        "table": "formal_tidb_week_c1300_k8_20261113_151326",
+        "trip_count_sum": 4235197
+      }
+    },
+    "1950:1": {
+      "equal": true,
+      "postgres": {
+        "engine_read": "postgres",
+        "rows": 42242,
+        "sha256": "ed285711c86ecc2d51ee7c24545d1a6654d5554d1f9712b245de39466f40b448",
+        "table": "formal_pg_week_c1950_k1_20261113_203548",
+        "trip_count_sum": 4235197
+      },
+      "tidb": {
+        "engine_read": "tikv",
+        "rows": 42242,
+        "sha256": "ed285711c86ecc2d51ee7c24545d1a6654d5554d1f9712b245de39466f40b448",
+        "table": "formal_tidb_week_c1950_k1_20261113_153354",
+        "trip_count_sum": 4235197
+      }
+    },
+    "1950:4": {
+      "equal": true,
+      "postgres": {
+        "engine_read": "postgres",
+        "rows": 42242,
+        "sha256": "ed285711c86ecc2d51ee7c24545d1a6654d5554d1f9712b245de39466f40b448",
+        "table": "formal_pg_week_c1950_k4_20261113_205553",
+        "trip_count_sum": 4235197
+      },
+      "tidb": {
+        "engine_read": "tikv",
+        "rows": 42242,
+        "sha256": "ed285711c86ecc2d51ee7c24545d1a6654d5554d1f9712b245de39466f40b448",
+        "table": "formal_tidb_week_c1950_k4_20261113_155405",
+        "trip_count_sum": 4235197
+      }
+    },
+    "1950:8": {
+      "equal": true,
+      "postgres": {
+        "engine_read": "postgres",
+        "rows": 42242,
+        "sha256": "ed285711c86ecc2d51ee7c24545d1a6654d5554d1f9712b245de39466f40b448",
+        "table": "formal_pg_week_c1950_k8_20261113_211601",
+        "trip_count_sum": 4235197
+      },
+      "tidb": {
+        "engine_read": "tikv",
+        "rows": 42242,
+        "sha256": "ed285711c86ecc2d51ee7c24545d1a6654d5554d1f9712b245de39466f40b448",
+        "table": "formal_tidb_week_c1950_k8_20261113_161421",
+        "trip_count_sum": 4235197
+      }
+    },
+    "650:1": {
+      "equal": true,
+      "postgres": {
+        "engine_read": "postgres",
+        "rows": 42242,
+        "sha256": "ed285711c86ecc2d51ee7c24545d1a6654d5554d1f9712b245de39466f40b448",
+        "table": "formal_pg_week_c650_k1_20261113_183433",
+        "trip_count_sum": 4235197
+      },
+      "tidb": {
+        "engine_read": "tikv",
+        "rows": 42242,
+        "sha256": "ed285711c86ecc2d51ee7c24545d1a6654d5554d1f9712b245de39466f40b448",
+        "table": "formal_tidb_week_c650_k1_20261113_133122",
+        "trip_count_sum": 4235197
+      }
+    },
+    "650:4": {
+      "equal": true,
+      "postgres": {
+        "engine_read": "postgres",
+        "rows": 42242,
+        "sha256": "ed285711c86ecc2d51ee7c24545d1a6654d5554d1f9712b245de39466f40b448",
+        "table": "formal_pg_week_c650_k4_20261113_185506",
+        "trip_count_sum": 4235197
+      },
+      "tidb": {
+        "engine_read": "tikv",
+        "rows": 42242,
+        "sha256": "ed285711c86ecc2d51ee7c24545d1a6654d5554d1f9712b245de39466f40b448",
+        "table": "formal_tidb_week_c650_k4_20261113_135208",
+        "trip_count_sum": 4235197
+      }
+    },
+    "650:8": {
+      "equal": true,
+      "postgres": {
+        "engine_read": "postgres",
+        "rows": 42242,
+        "sha256": "ed285711c86ecc2d51ee7c24545d1a6654d5554d1f9712b245de39466f40b448",
+        "table": "formal_pg_week_c650_k8_20261113_191513",
+        "trip_count_sum": 4235197
+      },
+      "tidb": {
+        "engine_read": "tikv",
+        "rows": 42242,
+        "sha256": "ed285711c86ecc2d51ee7c24545d1a6654d5554d1f9712b245de39466f40b448",
+        "table": "formal_tidb_week_c650_k8_20261113_141229",
+        "trip_count_sum": 4235197
+      }
+    }
+  },
+  "scope": "weekly_final_state"
+}

@@ -1,0 +1,54 @@
+﻿services:
+  pd0:
+    image: pingcap/pd:v8.5.2
+    volumes:
+      - ${AUDIT_DB_DATA:?}/tidb:/data
+      - ${AUDIT_DB_LOGS:?}/tidb:/logs
+      - /path/to/experiment-root/compose/tidb-htap-pinned/config/pd-reference.toml:/pd.toml:ro
+    command: ["--name=pd0", "--client-urls=http://0.0.0.0:2379", "--peer-urls=http://0.0.0.0:2380", "--advertise-client-urls=http://pd0:2379", "--advertise-peer-urls=http://pd0:2380", "--initial-cluster=pd0=http://pd0:2380", "--data-dir=/data/pd", "--config=/pd.toml", "--log-file=/logs/pd.log"]
+    mem_limit: 768m
+    cpus: 0.5
+  tikv:
+    image: pingcap/tikv:v8.5.2
+    volumes:
+      - ${AUDIT_DB_DATA:?}/tidb:/data
+      - ${AUDIT_DB_LOGS:?}/tidb:/logs
+      - /path/to/experiment-root/compose/tidb-htap-pinned/config/tikv-v8.5.2.toml:/tikv.toml:ro
+    command: ["--addr=0.0.0.0:20160", "--advertise-addr=tikv:20160", "--status-addr=0.0.0.0:20180", "--data-dir=/data/tikv", "--pd=pd0:2379", "--config=/tikv.toml", "--log-file=/logs/tikv.log"]
+    depends_on: [pd0]
+    mem_limit: 7g
+    cpus: 2.0
+  tidb:
+    image: pingcap/tidb:v8.5.2
+    ports: ["127.0.0.1:4440:4000"]
+    volumes:
+      - ${AUDIT_DB_LOGS:?}/tidb:/logs
+    command: ["--status=10080", "--advertise-address=tidb", "--store=tikv", "--path=pd0:2379", "--log-file=/logs/tidb.log"]
+    depends_on: [tikv]
+    mem_limit: 1g
+    cpus: 1.0
+  tiflash:
+    image: pingcap/tiflash:v8.5.2
+    volumes:
+      - ${AUDIT_DB_DATA:?}/tidb:/data
+      - ${AUDIT_DB_LOGS:?}/tidb:/logs
+      - /path/to/experiment-root/compose/tidb-htap-pinned/config/tiflash-v8.5.2.toml:/tiflash.toml:ro
+      - /path/to/experiment-root/compose/tidb-htap-pinned/config/tiflash-learner-v8.5.2.toml:/tiflash-learner.toml:ro
+    command: ["--config=/tiflash.toml"]
+    depends_on: [tikv, tidb]
+    mem_limit: 4g
+    cpus: 1.0
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: skripsi
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?}
+      POSTGRES_DB: fhvhv
+      TZ: UTC
+    ports: ["127.0.0.1:55432:5432"]
+    volumes:
+      - ${AUDIT_DB_DATA:?}/postgres:/var/lib/postgresql/data
+    shm_size: 1gb
+    mem_limit: 6g
+    cpus: 3.0
+

@@ -1,0 +1,56 @@
+[
+  {
+    "c": 650,
+    "k": 1,
+    "tidb": "formal_tidb_week_c650_k1_20261113_133122",
+    "postgres": "formal_pg_week_c650_k1_20261113_183433"
+  },
+  {
+    "c": 650,
+    "k": 4,
+    "tidb": "formal_tidb_week_c650_k4_20261113_135208",
+    "postgres": "formal_pg_week_c650_k4_20261113_185506"
+  },
+  {
+    "c": 650,
+    "k": 8,
+    "tidb": "formal_tidb_week_c650_k8_20261113_141229",
+    "postgres": "formal_pg_week_c650_k8_20261113_191513"
+  },
+  {
+    "c": 1300,
+    "k": 1,
+    "tidb": "formal_tidb_week_c1300_k1_20261113_143249",
+    "postgres": "formal_pg_week_c1300_k1_20261113_193523"
+  },
+  {
+    "c": 1300,
+    "k": 4,
+    "tidb": "formal_tidb_week_c1300_k4_20261113_145304",
+    "postgres": "formal_pg_week_c1300_k4_20261113_195528"
+  },
+  {
+    "c": 1300,
+    "k": 8,
+    "tidb": "formal_tidb_week_c1300_k8_20261113_151326",
+    "postgres": "formal_pg_week_c1300_k8_20261113_201536"
+  },
+  {
+    "c": 1950,
+    "k": 1,
+    "tidb": "formal_tidb_week_c1950_k1_20261113_153354",
+    "postgres": "formal_pg_week_c1950_k1_20261113_203548"
+  },
+  {
+    "c": 1950,
+    "k": 4,
+    "tidb": "formal_tidb_week_c1950_k4_20261113_155405",
+    "postgres": "formal_pg_week_c1950_k4_20261113_205553"
+  },
+  {
+    "c": 1950,
+    "k": 8,
+    "tidb": "formal_tidb_week_c1950_k8_20261113_161421",
+    "postgres": "formal_pg_week_c1950_k8_20261113_211601"
+  }
+]

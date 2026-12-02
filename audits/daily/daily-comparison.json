@@ -1,0 +1,141 @@
+{
+  "matches": 9,
+  "pairs": {
+    "1440:1": {
+      "equal": true,
+      "postgres": {
+        "rows": 6049,
+        "sha256": "8956b2e3ad2565f18f1605e0a8cf67091b7565f68ebccf717b819bcab6ebf51f",
+        "table": "formal_pg_daily_c1440_k1_20261109_165033",
+        "trip_count_sum": 663563
+      },
+      "tidb": {
+        "rows": 6049,
+        "sha256": "8956b2e3ad2565f18f1605e0a8cf67091b7565f68ebccf717b819bcab6ebf51f",
+        "table": "formal_tidb_daily_c1440_k1_20261109_143637",
+        "trip_count_sum": 663563
+      }
+    },
+    "1440:4": {
+      "equal": true,
+      "postgres": {
+        "rows": 6049,
+        "sha256": "8956b2e3ad2565f18f1605e0a8cf67091b7565f68ebccf717b819bcab6ebf51f",
+        "table": "formal_pg_daily_c1440_k4_20261109_165151",
+        "trip_count_sum": 663563
+      },
+      "tidb": {
+        "rows": 6049,
+        "sha256": "8956b2e3ad2565f18f1605e0a8cf67091b7565f68ebccf717b819bcab6ebf51f",
+        "table": "formal_tidb_daily_c1440_k4_20261109_143759",
+        "trip_count_sum": 663563
+      }
+    },
+    "1440:8": {
+      "equal": true,
+      "postgres": {
+        "rows": 6049,
+        "sha256": "8956b2e3ad2565f18f1605e0a8cf67091b7565f68ebccf717b819bcab6ebf51f",
+        "table": "formal_pg_daily_c1440_k8_20261109_165311",
+        "trip_count_sum": 663563
+      },
+      "tidb": {
+        "rows": 6049,
+        "sha256": "8956b2e3ad2565f18f1605e0a8cf67091b7565f68ebccf717b819bcab6ebf51f",
+        "table": "formal_tidb_daily_c1440_k8_20261109_143921",
+        "trip_count_sum": 663563
+      }
+    },
+    "288:1": {
+      "equal": true,
+      "postgres": {
+        "rows": 6049,
+        "sha256": "8956b2e3ad2565f18f1605e0a8cf67091b7565f68ebccf717b819bcab6ebf51f",
+        "table": "formal_pg_daily_c288_k1_20261109_165432",
+        "trip_count_sum": 663563
+      },
+      "tidb": {
+        "rows": 6049,
+        "sha256": "8956b2e3ad2565f18f1605e0a8cf67091b7565f68ebccf717b819bcab6ebf51f",
+        "table": "formal_tidb_daily_c288_k1_20261109_144045",
+        "trip_count_sum": 663563
+      }
+    },
+    "288:4": {
+      "equal": true,
+      "postgres": {
+        "rows": 6049,
+        "sha256": "8956b2e3ad2565f18f1605e0a8cf67091b7565f68ebccf717b819bcab6ebf51f",
+        "table": "formal_pg_daily_c288_k4_20261109_170106",
+        "trip_count_sum": 663563
+      },
+      "tidb": {
+        "rows": 6049,
+        "sha256": "8956b2e3ad2565f18f1605e0a8cf67091b7565f68ebccf717b819bcab6ebf51f",
+        "table": "formal_tidb_daily_c288_k4_20261109_144728",
+        "trip_count_sum": 663563
+      }
+    },
+    "288:8": {
+      "equal": true,
+      "postgres": {
+        "rows": 6049,
+        "sha256": "8956b2e3ad2565f18f1605e0a8cf67091b7565f68ebccf717b819bcab6ebf51f",
+        "table": "formal_pg_daily_c288_k8_20261109_170740",
+        "trip_count_sum": 663563
+      },
+      "tidb": {
+        "rows": 6049,
+        "sha256": "8956b2e3ad2565f18f1605e0a8cf67091b7565f68ebccf717b819bcab6ebf51f",
+        "table": "formal_tidb_daily_c288_k8_20261109_145406",
+        "trip_count_sum": 663563
+      }
+    },
+    "60:1": {
+      "equal": true,
+      "postgres": {
+        "rows": 6049,
+        "sha256": "8956b2e3ad2565f18f1605e0a8cf67091b7565f68ebccf717b819bcab6ebf51f",
+        "table": "formal_pg_daily_c60_k1_20261109_171416",
+        "trip_count_sum": 663563
+      },
+      "tidb": {
+        "rows": 6049,
+        "sha256": "8956b2e3ad2565f18f1605e0a8cf67091b7565f68ebccf717b819bcab6ebf51f",
+        "table": "formal_tidb_daily_c60_k1_20261109_150049",
+        "trip_count_sum": 663563
+      }
+    },
+    "60:4": {
+      "equal": true,
+      "postgres": {
+        "rows": 6049,
+        "sha256": "8956b2e3ad2565f18f1605e0a8cf67091b7565f68ebccf717b819bcab6ebf51f",
+        "table": "formal_pg_daily_c60_k4_20261109_173950",
+        "trip_count_sum": 663563
+      },
+      "tidb": {
+        "rows": 6049,
+        "sha256": "8956b2e3ad2565f18f1605e0a8cf67091b7565f68ebccf717b819bcab6ebf51f",
+        "table": "formal_tidb_daily_c60_k4_20261109_152827",
+        "trip_count_sum": 663563
+      }
+    },
+    "60:8": {
+      "equal": true,
+      "postgres": {
+        "rows": 6049,
+        "sha256": "8956b2e3ad2565f18f1605e0a8cf67091b7565f68ebccf717b819bcab6ebf51f",
+        "table": "formal_pg_daily_c60_k8_20261109_180525",
+        "trip_count_sum": 663563
+      },
+      "tidb": {
+        "rows": 6049,
+        "sha256": "8956b2e3ad2565f18f1605e0a8cf67091b7565f68ebccf717b819bcab6ebf51f",
+        "table": "formal_tidb_daily_c60_k8_20261109_155405",
+        "trip_count_sum": 663563
+      }
+    }
+  },
+  "phase": "daily"
+}

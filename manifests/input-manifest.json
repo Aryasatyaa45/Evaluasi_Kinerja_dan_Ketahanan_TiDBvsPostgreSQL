@@ -1,0 +1,27 @@
+{
+  "dataset": "FHVHV 2025; Januari 2025 digunakan untuk eksperimen formal",
+  "schema": [
+    "trip_id",
+    "pickup_zone_id",
+    "event_datetime",
+    "request_datetime"
+  ],
+  "scopes": {
+    "daily": {
+      "events": 663563,
+      "chunks": 67,
+      "period": "2025-01-01"
+    },
+    "weekly": {
+      "events": 4235197,
+      "chunks": 424,
+      "period": "2025-01-01/2025-01-07"
+    },
+    "monthly": {
+      "events": 20405666,
+      "chunks": 2041,
+      "period": "2025-01"
+    }
+  },
+  "note": "Input Parquet dan TSV lengkap tidak didistribusikan di repositori publik."
+}

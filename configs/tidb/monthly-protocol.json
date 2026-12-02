@@ -1,0 +1,35 @@
+{
+  "created_at_utc": "2026-11-09T23:37:59.875711+00:00",
+  "label": "monthly-initial-no-intercell-restart",
+  "engine": "TiDB v8.5.2 / TiFlash forced-read",
+  "scope": "January 2025 full month 20,405,666 events; independent from v2 daily backup and discarded v3",
+  "compression": [
+    2880,
+    5760,
+    8640
+  ],
+  "clients": [
+    1,
+    4,
+    8
+  ],
+  "cells": 9,
+  "input_chunks": 2041,
+  "chunk_rows": 10000,
+  "query_window_seconds": 1200,
+  "query_timeout_seconds": 120,
+  "intercell": "no TiKV/TiFlash restart; retire only finished target TiFlash replica while retaining row-store, logs, and run artifacts",
+  "fresh_start": "pinned data/log emptied before initial service start; forced-read isolated probe 3/3 success",
+  "limits": [
+    "single-node Azure burstable 4 CPU / 16 GiB",
+    "prior v2 daily results not directly equivalent to monthly coverage",
+    "no independent repeat; CPU credits not yet audited",
+    "cross-engine detailed result-set comparison v2 daily pending"
+  ],
+  "script_sha256": {
+    "tidb_monthly_initial.py": "86903c53c35fd31128dc8cf417fdb12cfcccb4c1a54f100dcd5fe0dc194b308e",
+    "replay_month_tidb_initial.py": "7f02880013434f35037504ee5f9b47ca4889301beb3c3f0b74444f7c320ba595",
+    "query_month_tidb_initial.py": "a81e11f5933dcf8fd1279dfeeb25ae6740b13ce916e1fe1d23b7fcc017be9818"
+  },
+  "input_manifest_sha256": "31fbb28e2f5e1e325a470e90ecef9ea0ef4a604e086ec989f9a07886c67dbe8d"
+}

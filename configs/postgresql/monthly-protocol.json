@@ -1,0 +1,33 @@
+{
+  "created_at_utc": "2026-11-10T04:01:06.539153+00:00",
+  "label": "postgres-month-initial-no-intercell-restart",
+  "input_rows": 20405666,
+  "input_chunks": 2041,
+  "chunk_rows": 10000,
+  "compression": [
+    2880,
+    5760,
+    8640
+  ],
+  "clients": [
+    1,
+    4,
+    8
+  ],
+  "query_window_seconds": 1200,
+  "query_timeout_seconds": 120,
+  "stack": "PostgreSQL 16 alone on fresh empty data dir, 3 CPU/6 GiB",
+  "intercell": "no postgres restart; preserve all targets and artifacts",
+  "limitations": [
+    "TiDB monthly only 2 PASS and 7 degraded; do not claim paired PASS for other cells",
+    "TiDB monthly had OOM auto-restart in 3 cells",
+    "single-node B-series, CPU credits not audited",
+    "no independent repeats"
+  ],
+  "script_sha256": {
+    "postgres_monthly_initial.py": "8c4d294a00c903588b1165295547ac619c1d0ed63c7bc788b6b84778b1fc1c1e",
+    "replay_month_postgres_initial.py": "cb0f002c21921f545bf62fc52637537a64db87da9b2922b245edb4e2b3aa2c50",
+    "query_month_postgres_initial.py": "949f215d9ac57bff81c2739d50c49cc6c48d039a5c354085365a22afbbfb000b"
+  },
+  "input_manifest_sha256": "31fbb28e2f5e1e325a470e90ecef9ea0ef4a604e086ec989f9a07886c67dbe8d"
+}
