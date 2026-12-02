@@ -1,4 +1,4 @@
-{
-  "postgresql:PASS": 10,
-  "tidb:PASS": 9
+﻿{
+    "postgresql:PASS":  9,
+    "tidb:PASS":  9
 }
